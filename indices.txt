@@ -1,0 +1,8 @@
+211: const label = loadEditableContent().products?.[0]?.name || "Dreamy Villa";
+268: const label = loadEditableContent().products?.[0]?.name || "Hello Kitty & Kuromi Dream Villa Dollhouse";
+355: const label = loadEditableContent().products?.[0]?.name || "Hello Kitty Dream Villa Fully Dollhouse";
+442: const label = loadEditableContent().products?.[0]?.name || "Kuromi Princess DIY Castle";
+529: const label = loadEditableContent().products?.[0]?.name || "Cute Ride-On Wiggle Car for Toddlers";
+616: const label = loadEditableContent().products?.[0]?.name || "RC Monster Truck 1:12 4WD Off-Road";
+703: const label = loadEditableContent().products?.[0]?.name || "F1 Racing Building Block Car";
+790: const label = loadEditableContent().products?.[0]?.name || "Kuromi Kids Projection Drawing Desk";
